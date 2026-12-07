@@ -12,7 +12,7 @@ Dialectra is a collaborative university NLP project that identifies Egyptian, Sa
 
 ![Dialectra classification tool](screenshots/02-classification-tool.png)
 
-These original application screenshots were extracted from the team's academic report.
+These are original application screenshots.
 
 ## Features
 
