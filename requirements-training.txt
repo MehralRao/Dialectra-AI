@@ -1,0 +1,10 @@
+-r requirements.txt
+pandas
+matplotlib
+seaborn
+scipy
+kagglehub
+google-api-python-client
+groq
+langdetect
+jupyter
