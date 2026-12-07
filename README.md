@@ -4,6 +4,16 @@
 
 Dialectra is a collaborative university NLP project that identifies Egyptian, Saudi and Levantine Arabic from written text and transcribed speech. It combines statistical text classification with linguistic markers and an ambiguity-handling rule.
 
+## Application preview
+
+![Dialectra landing page](screenshots/01-landing-page.png)
+
+### Arabic dialect classification interface
+
+![Dialectra classification tool](screenshots/02-classification-tool.png)
+
+These original application screenshots were extracted from the team's academic report.
+
 ## Features
 
 - Arabic text input, uploaded WAV/MP3 audio and live microphone recording.
@@ -38,6 +48,14 @@ Results below are from the supplied final training notebook, not a new independe
 | QADI test subset | 1,140 | 73.07% | 0.65 |
 
 Performance differs across domains. Saudi recall was 0.30 on the YouTube benchmark and 0.41 on the QADI subset. The results should not be interpreted as general accuracy across all Arabic dialects or speech recordings.
+
+### Confusion matrices
+
+| Internal test split | YouTube benchmark | QADI test subset |
+| --- | --- | --- |
+| ![Internal test confusion matrix](screenshots/03-internal-confusion-matrix.png) | ![YouTube confusion matrix](screenshots/04-youtube-confusion-matrix.png) | ![QADI confusion matrix](screenshots/05-qadi-confusion-matrix.png) |
+
+[View the original evaluation figures and screenshots](screenshots/README.md). These figures document the original project evaluation, not a new test run.
 
 ## Technology stack
 
